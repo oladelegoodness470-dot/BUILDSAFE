@@ -1,0 +1,9 @@
+
+Part,Type,Quantity,Unit price (NGN),Line total (NGN),Link,Vendor,Funding,Notes
+ESP32 Development Board,Part,1,10500.00,10500.00,https://www.microscale.net/search?q=Esp32&options%5Bprefix%5D=last,Microscale,Already own,Main microcontroller controlling sensors and wireless communication.
+DHT22 Sensor,Part,1,2000.00,2000.00,https://www.microscale.net/products/temperature-and-humidity-sensor?_pos=3&_psq=DHT22+Sensor&_psid=91f864f3a&_ss=e,Microscale,Already own,Measures ambient temperature and humidity. Confirm this is DHT22 and not the existing DHT11.
+MPU6050,Part,1,4000.00,4000.00,https://www.microscale.net/search?q=MPU6050&options%5Bprefix%5D=last,Microscale,Already own,Measures acceleration and angular motion for additional monitoring functionality.
+DS3231 RTC,Part,1,5000.00,5000.00,https://www.microscale.net/search?q=DS3231+RTC&options%5Bprefix%5D=last,Microscale,Already own,Provides accurate timestamps for recorded measurements.
+MicroSD Card Module,Part,1,1400.00,1400.00,https://www.microscale.net/search?q=MicroSD+Card+Module&options%5Bprefix%5D=last,Microscale,Already own,Stores monitoring data locally.
+Custom PCB,PCB,1,5000.00,5000.00,,,Grant,Custom PCB integrating the electronics into an organised hardware design.
+Enclosure,3D printed,1,4000.00,4000.00,,,Grant,Protective housing for the assembled electronics.
